@@ -1,0 +1,3 @@
+Upstream: https://github.com/crewAIInc/crewAI
+Revision: 374c05392021271cabb809868282d949e0efbbe2
+Original tree: 10de3e1bec6485f2822e319c470c9101d6484cd5
